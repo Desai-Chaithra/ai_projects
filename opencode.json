@@ -1,0 +1,27 @@
+
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "npm test": "allow",
+      "git push *": "ask"
+    },
+    "read": {
+      "*": "allow",
+      "./.env": "deny"
+    }
+  },
+  "mcp": {
+    "servers": {
+      "playwright": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@playwright/mcp@latest"
+        ]
+      }
+    }
+  }
+}
